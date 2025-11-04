@@ -1,0 +1,33 @@
+{
+	"name": "mirzaev/neuroseti",
+	"description": "Library for easy neural networks support",
+	"homepage": "https://git.svoboda.works/mirzaev/neuroseti",
+	"type": "library",
+	"keywords": [],
+	"readme": "README.md",
+	"license": "WTFPL",
+	"authors": [
+		{
+			"name": "Arsen Mirzaev Tatyano-Muradovich",
+			"email": "arsen@mirzaev.sexy",
+			"homepage": "https://mirzaev.sexy",
+			"role": "Creator"
+		}
+	],
+	"support": {
+		"issues": "https://git.svoboda.works/mirzaev/neuroseti/issues"
+	},
+	"require": {
+		"php": "^8.4"
+	},
+	"autoload": {
+		"psr-4": {
+			"mirzaev\\neuroseti\\": "mirzaev/neuroseti/system"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"mirzaev\\neuroseti\\tests\\": "mirzaev/neuroseti/tests"
+		}
+	}
+}
