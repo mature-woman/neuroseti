@@ -61,7 +61,7 @@ enum network: string
 			static::gpt_5_mini => 'GPT-5 mini',
 			static::gpt_5_nano => 'GPT-5 nano',
 			static::gpt_5_pro => 'GPT-5 pro',
-			static::gpt_5_pro => 'GPT-5.1',
+			static::gpt_5_1 => 'GPT-5.1',
 			static::gpt_realtime => 'GPT realtime',
 			static::gpt_realtime_mini => 'GPT realtime mini',
 			static::sora_2 => 'Sora 2',
